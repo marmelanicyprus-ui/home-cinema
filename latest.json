@@ -1,0 +1,23 @@
+{
+  "version": "3.2.4",
+  "date": "2026-12-06",
+  "notes": [
+    "Витрина на телевизоре отвечает на пульт сразу: обложки больше не задерживают страницу"
+  ],
+  "windows": {
+    "electron": "45.2.3",
+    "app": {
+      "file": "windows/app-3.2.4.tar.gz",
+      "sha256": "fdbfe5c94cff193dcc9e2e0dcbf3680828b7747e040401ee04fad8860a7d0b28",
+      "size": 1035697
+    },
+    "installerPage": "https://github.com/marmelanicyprus-ui/home-cinema"
+  },
+  "android": {
+    "versionCode": 20,
+    "versionName": "3.2",
+    "file": "android/home-cinema-3.2.apk",
+    "sha256": "1452b760cf8fd5d4a5f089b0dbd34eadc15ca9ef857b56298943345c8d3313d8",
+    "size": 44046535
+  }
+}
